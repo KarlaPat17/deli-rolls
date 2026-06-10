@@ -1,0 +1,243 @@
+/* Logo principal y menú de navegación */
+
+:root {
+    --rosa:#f6bfd0;
+    --azul:#cdeeff;
+    --cafe:#5a2a12;
+}
+
+
+/* Estilos base del sitio */
+
+@font-face{font-family:'mifuente';src:url(fonts/PlaywriteNO-Light.ttf);}
+@font-face{font-family:'mifuente2';src:url(fonts/SourGummy-Regular.ttf);}
+
+:root{
+ --rosa:#ffd7e5;
+ --rosa2:#fff4f8;
+ --azul:#dff2ff;
+ --cafe:#4b210e;
+}
+
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:linear-gradient(#fff,#fff7fa);
+ font-family:'mifuente2',sans-serif;
+ color:#222;
+}
+
+#Encabezado,#menu{display:none;}
+/* Bienvenida, título y subtítulo */
+/* barra */
+.sitios{
+ max-width:1200px;
+ margin:25px auto;
+ background:var(--rosa);
+ border-radius:22px;
+ padding:18px;
+ display:flex;
+ justify-content:center;
+ gap:40px;
+}
+.sitios a{text-decoration:none;color:#4b210e;font-size:28px;font-family:'mifuente'}
+
+/* bienvenida */
+.hero{
+ max-width:1200px;
+ margin:30px auto;
+ text-align:center;
+}
+.bienvenida{
+ font-family:'mifuente';
+ font-size:70px;
+ color:var(--cafe);
+}
+.subtitulo{
+ color:#ff77aa;
+ font-size:52px;
+ font-family:'mifuente';
+}
+
+/* vision + imagen */
+.bloque-superior{
+ display:grid;
+ grid-template-columns:1fr 1.6fr;
+ gap:25px;
+ max-width:1200px;
+ margin:30px auto;
+}
+.vision{
+ background:white;
+ border:3px dashed #f6c4d8;
+ border-radius:30px;
+ padding:30px;
+ box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+.vision h2,.menu-card h2,.texto h2{
+ font-family:'mifuente';
+ color:var(--cafe);
+}
+.heroimg img,.img{
+ width:100%;
+ border-radius:30px;
+ border:6px solid #f5bfd3;
+}
+/* Contenedor principal y columnas del menú */
+/* menú */
+.menu-card{
+ max-width:1200px;
+ margin:40px auto;
+ background:#fffafb;
+ border:5px solid #f5c4d8;
+ border-radius:40px;
+ padding:30px;
+}
+.menu-card .titulo{
+ text-align:center;
+ font-size:60px;
+ color:#ff6fa5;
+ font-family:'mifuente';
+}
+.columnas{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:40px;
+}
+.columnas li{
+ list-style:none;
+ margin:12px 0;
+ background:#dff2ff;
+ padding:14px;
+ border-radius:16px;
+}
+/* Quiénes somos, historia y calidad */
+/* tarjetas */
+.cards{
+ max-width:1200px;
+ margin:40px auto;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:25px;
+}
+.texto{
+ padding:25px;
+ border-radius:25px;
+ min-height:250px;
+ text-align:center;
+ line-height:1.8;
+}
+.cards .texto:nth-child(odd){
+ background:#eef8ff;
+ border:2px dashed #b8daf6;
+}
+.cards .texto:nth-child(even){
+ background:#ffeef5;
+ border:2px dashed #f0bfd2;
+}
+/* Logo inferior y datos de contacto */
+.logo{display:block;margin:40px auto;width:220px}
+
+@media(max-width:800px){
+ .bloque-superior,.columnas,.cards{grid-template-columns:1fr}
+ .bienvenida{font-size:42px}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================================
+   COMPATIBILIDAD UNIVERSAL Y RESPONSIVE
+   ===================================================== */
+/* Ajuste universal */
+*{
+    max-width:100%;
+}
+
+/* Imágenes adaptables */
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+/* Información de menú y contacto */
+.menu-info,
+.contacto-info{
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:20px;
+    background:#fff;
+}
+
+/* Tablets */
+@media screen and (max-width: 992px){
+    .topbar,
+    .bloque-superior,
+    .columnas,
+    .cards{
+        display:flex;
+        flex-direction:column;
+    }
+
+    .sitios{
+        flex-wrap:wrap;
+    }
+}
+
+/* Celulares */
+@media screen and (max-width: 768px){
+    body{
+        font-size:16px;
+    }
+
+    .bienvenida{
+        font-size:42px;
+    }
+
+    .subtitulo{
+        font-size:30px;
+    }
+
+    .sitios{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+}
+
+/* Pantallas muy pequeñas */
+@media screen and (max-width:480px){
+    .bienvenida{
+        font-size:32px;
+    }
+
+    .menu-card,
+    .vision,
+    .texto{
+        padding:15px;
+    }
+}
